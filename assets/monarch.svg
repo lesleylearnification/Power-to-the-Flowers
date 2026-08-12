@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 190"><defs>
+<filter id="paper" x="-25%" y="-25%" width="160%" height="160%">
+  <feTurbulence type="fractalNoise" baseFrequency="0.52" numOctaves="3" seed="11" result="noise"/>
+  <feColorMatrix in="noise" type="saturate" values="0" result="gray"/>
+  <feComponentTransfer in="gray" result="grain"><feFuncA type="table" tableValues="0 .11"/></feComponentTransfer>
+  <feBlend in="SourceGraphic" in2="grain" mode="multiply"/>
+  <feDropShadow dx="5" dy="7" stdDeviation="3" flood-color="#153727" flood-opacity=".28"/>
+</filter>
+<filter id="lift" x="-30%" y="-30%" width="170%" height="170%"><feDropShadow dx="4" dy="5" stdDeviation="2.4" flood-color="#153727" flood-opacity=".26"/></filter>
+</defs><g filter="url(#paper)">
+<path d="M111 96 C80 24 20 18 22 80 C24 138 74 151 114 112Z" fill="#ec7d2b" stroke="#1d2923" stroke-width="8"/>
+<path d="M129 96 C160 24 220 18 218 80 C216 138 166 151 126 112Z" fill="#ec7d2b" stroke="#1d2923" stroke-width="8"/>
+<path d="M111 108 C75 111 63 165 93 174 C121 180 127 142 124 116Z" fill="#f3a33a" stroke="#1d2923" stroke-width="7"/>
+<path d="M129 108 C165 111 177 165 147 174 C119 180 113 142 116 116Z" fill="#f3a33a" stroke="#1d2923" stroke-width="7"/>
+<path d="M120 55 V166" stroke="#1d2923" stroke-width="10"/>
+<path d="M113 58 Q94 24 73 29 M127 58 Q146 24 167 29" fill="none" stroke="#1d2923" stroke-width="5" stroke-linecap="round"/>
+<g stroke="#1d2923" stroke-width="5" fill="none"><path d="M34 82 L87 92 M52 45 L105 101 M206 82 L153 92 M188 45 L135 101"/><path d="M53 123 L98 113 M187 123 L142 113"/></g>
+<g fill="#fff5d9"><circle cx="48" cy="63" r="6"/><circle cx="67" cy="93" r="5"/><circle cx="45" cy="107" r="4"/><circle cx="192" cy="63" r="6"/><circle cx="173" cy="93" r="5"/><circle cx="195" cy="107" r="4"/></g>
+</g></svg>

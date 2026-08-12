@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 90 170"><defs>
+<filter id="paper" x="-25%" y="-25%" width="160%" height="160%">
+  <feTurbulence type="fractalNoise" baseFrequency="0.52" numOctaves="3" seed="59" result="noise"/>
+  <feColorMatrix in="noise" type="saturate" values="0" result="gray"/>
+  <feComponentTransfer in="gray" result="grain"><feFuncA type="table" tableValues="0 .11"/></feComponentTransfer>
+  <feBlend in="SourceGraphic" in2="grain" mode="multiply"/>
+  <feDropShadow dx="5" dy="7" stdDeviation="3" flood-color="#153727" flood-opacity=".28"/>
+</filter>
+<filter id="lift" x="-30%" y="-30%" width="170%" height="170%"><feDropShadow dx="4" dy="5" stdDeviation="2.4" flood-color="#153727" flood-opacity=".26"/></filter>
+</defs><g filter="url(#paper)"><path d="M45 160 Q42 90 46 22" stroke="#2f7741" stroke-width="8"/><path d="M43 103 Q18 90 12 108 Q28 122 43 103Z" fill="#4d984c"/><g fill="#7653a8"><ellipse cx="44" cy="28" rx="13" ry="21"/><ellipse cx="31" cy="48" rx="13" ry="19"/><ellipse cx="55" cy="49" rx="13" ry="19"/><ellipse cx="29" cy="70" rx="12" ry="18"/><ellipse cx="57" cy="71" rx="12" ry="18"/><ellipse cx="40" cy="90" rx="12" ry="18"/></g></g></svg>

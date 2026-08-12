@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 270 200"><defs>
+<filter id="paper" x="-25%" y="-25%" width="160%" height="160%">
+  <feTurbulence type="fractalNoise" baseFrequency="0.52" numOctaves="3" seed="29" result="noise"/>
+  <feColorMatrix in="noise" type="saturate" values="0" result="gray"/>
+  <feComponentTransfer in="gray" result="grain"><feFuncA type="table" tableValues="0 .11"/></feComponentTransfer>
+  <feBlend in="SourceGraphic" in2="grain" mode="multiply"/>
+  <feDropShadow dx="5" dy="7" stdDeviation="3" flood-color="#153727" flood-opacity=".28"/>
+</filter>
+<filter id="lift" x="-30%" y="-30%" width="170%" height="170%"><feDropShadow dx="4" dy="5" stdDeviation="2.4" flood-color="#153727" flood-opacity=".26"/></filter>
+</defs><g filter="url(#paper)">
+<ellipse cx="138" cy="132" rx="76" ry="43" fill="#df7428"/>
+<path d="M72 127 C43 94 19 80 8 100 C1 119 20 152 83 153Z" fill="#df7428"/>
+<path d="M16 105 C29 137 49 150 70 153 C49 168 26 154 16 105Z" fill="#fff0df"/>
+<circle cx="199" cy="95" r="42" fill="#e98231"/>
+<path d="M169 67 L178 20 L207 62 M205 64 L244 27 L235 79" fill="#dd6e27" stroke="#77401f" stroke-width="5"/>
+<path d="M172 110 C194 128 221 125 239 106 C230 139 205 149 183 137Z" fill="#fff0df"/>
+<circle cx="212" cy="87" r="5" fill="#192720"/>
+<circle cx="241" cy="104" r="7" fill="#192720"/>
+<path d="M118 164 L112 195 M156 166 L163 195" stroke="#6d3b25" stroke-width="10" stroke-linecap="round"/>
+<path d="M186 112 q12 8 23 2" fill="none" stroke="#b35423" stroke-width="4"/>
+</g></svg>

@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 650">
+<defs>
+  <filter id="paper" x="-25%" y="-25%" width="160%" height="160%">
+    <feTurbulence type="fractalNoise" baseFrequency="0.48" numOctaves="3" seed="73" result="noise"/>
+    <feColorMatrix in="noise" type="saturate" values="0" result="gray"/>
+    <feComponentTransfer in="gray" result="grain"><feFuncA type="table" tableValues="0 .12"/></feComponentTransfer>
+    <feBlend in="SourceGraphic" in2="grain" mode="multiply"/>
+    <feDropShadow dx="6" dy="8" stdDeviation="3" flood-color="#153727" flood-opacity=".28"/>
+  </filter>
+  <filter id="lift" x="-30%" y="-30%" width="170%" height="170%"><feDropShadow dx="4" dy="5" stdDeviation="2.4" flood-color="#153727" flood-opacity=".25"/></filter>
+</defs>
+<g filter="url(#paper)">
+  <circle cx="270" cy="282" r="224" fill="#f2cf4b"/>
+  <circle cx="270" cy="282" r="196" fill="#fff1a0"/>
+  <!-- leafy hair mass -->
+  <path d="M105 553 C119 449 117 339 135 247 C151 165 204 97 280 79 C366 59 430 114 453 193 C474 266 448 343 415 397 C380 454 358 505 359 582 Z" fill="#165f39"/>
+  <path d="M129 571 C146 473 183 419 240 392 C293 366 350 372 392 407 C423 433 443 481 451 571Z" fill="#397f45"/>
+  <!-- neck / shoulders -->
+  <path d="M241 394 C251 447 241 474 211 504 C251 528 319 531 367 500 C337 470 329 442 335 395Z" fill="#84c34f"/>
+  <path d="M147 590 C177 502 219 466 284 459 C350 466 397 505 421 590Z" fill="#4a9148"/>
+  <!-- face in elegant profile -->
+  <path d="M214 157 C259 125 329 125 363 165 C389 195 390 235 378 262 C371 278 381 288 397 296 C407 301 408 313 397 319 C389 323 387 330 392 336 C398 345 393 355 382 357 C374 359 372 366 375 374 C378 385 368 393 355 392 C337 390 330 409 313 421 C290 437 259 435 237 420 C205 398 191 365 188 326 C184 273 179 204 214 157Z" fill="#9fd45f"/>
+  <path d="M223 166 C251 144 290 137 322 148 C274 167 244 205 236 251 C229 292 231 345 253 397 C224 380 206 345 201 304 C194 252 196 194 223 166Z" fill="#b7e07b" opacity=".72"/>
+  <!-- eye and brow -->
+  <path d="M297 245 Q322 229 345 244 Q324 256 299 248Z" fill="#fff3da"/>
+  <path d="M303 246 Q321 237 338 244 Q323 250 305 247Z" fill="#244d34"/>
+  <circle cx="324" cy="245" r="5" fill="#173e2c"/>
+  <path d="M292 225 Q320 207 350 224" fill="none" stroke="#3f7d44" stroke-width="6" stroke-linecap="round"/>
+  <!-- nose, lips, jaw -->
+  <path d="M358 247 Q367 268 379 281" fill="none" stroke="#67aa49" stroke-width="6" stroke-linecap="round"/>
+  <path d="M375 321 Q392 326 399 318" fill="none" stroke="#1b4a31" stroke-width="5" stroke-linecap="round"/>
+  <path d="M371 335 Q389 343 399 334" fill="none" stroke="#1b4a31" stroke-width="5" stroke-linecap="round"/>
+  <path d="M336 392 Q357 400 373 388" fill="none" stroke="#5b9e45" stroke-width="5" stroke-linecap="round"/>
+  <!-- leaf hair pieces -->
+  <g stroke="#174e32" stroke-width="2.5">
+    <ellipse cx="154" cy="214" rx="72" ry="24" fill="#1f713f" transform="rotate(24 154 214)"/>
+    <ellipse cx="142" cy="286" rx="76" ry="25" fill="#17683b" transform="rotate(2 142 286)"/>
+    <ellipse cx="154" cy="359" rx="72" ry="24" fill="#2b8046" transform="rotate(-18 154 359)"/>
+    <ellipse cx="190" cy="128" rx="66" ry="23" fill="#1c6d3d" transform="rotate(52 190 128)"/>
+    <ellipse cx="239" cy="105" rx="67" ry="23" fill="#17683b" transform="rotate(75 239 105)"/>
+    <ellipse cx="298" cy="102" rx="67" ry="23" fill="#1b7440" transform="rotate(101 298 102)"/>
+    <ellipse cx="350" cy="125" rx="66" ry="23" fill="#17683b" transform="rotate(129 350 125)"/>
+    <ellipse cx="400" cy="177" rx="62" ry="22" fill="#2b8046" transform="rotate(150 400 177)"/>
+    <ellipse cx="421" cy="246" rx="66" ry="22" fill="#1f713f" transform="rotate(173 421 246)"/>
+    <ellipse cx="417" cy="315" rx="66" ry="22" fill="#2f8448" transform="rotate(193 417 315)"/>
+  </g>
+  <g fill="#448f4c">
+    <ellipse cx="125" cy="174" rx="50" ry="18" transform="rotate(35 125 174)"/>
+    <ellipse cx="119" cy="334" rx="48" ry="18" transform="rotate(-18 119 334)"/>
+    <ellipse cx="420" cy="379" rx="50" ry="18" transform="rotate(206 420 379)"/>
+  </g>
+  <!-- flowers pinned into hair -->
+  <g filter="url(#lift)">
+    <g transform="translate(158 137)"><circle r="15" fill="#efbf30"/><g fill="#ed6f8b"><circle cy="-22" r="15"/><circle cx="21" cy="-7" r="15"/><circle cx="13" cy="18" r="15"/><circle cx="-13" cy="18" r="15"/><circle cx="-21" cy="-7" r="15"/></g></g>
+    <g transform="translate(356 141) scale(.9)"><circle r="15" fill="#efbf30"/><g fill="#7655aa"><circle cy="-22" r="15"/><circle cx="21" cy="-7" r="15"/><circle cx="13" cy="18" r="15"/><circle cx="-13" cy="18" r="15"/><circle cx="-21" cy="-7" r="15"/></g></g>
+    <g transform="translate(415 350) scale(.72)"><circle r="15" fill="#efbf30"/><g fill="#ef8732"><circle cy="-22" r="15"/><circle cx="21" cy="-7" r="15"/><circle cx="13" cy="18" r="15"/><circle cx="-13" cy="18" r="15"/><circle cx="-21" cy="-7" r="15"/></g></g>
+  </g>
+</g>
+</svg>

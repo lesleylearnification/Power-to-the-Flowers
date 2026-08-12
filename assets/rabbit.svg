@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 205"><defs>
+<filter id="paper" x="-25%" y="-25%" width="160%" height="160%">
+  <feTurbulence type="fractalNoise" baseFrequency="0.52" numOctaves="3" seed="23" result="noise"/>
+  <feColorMatrix in="noise" type="saturate" values="0" result="gray"/>
+  <feComponentTransfer in="gray" result="grain"><feFuncA type="table" tableValues="0 .11"/></feComponentTransfer>
+  <feBlend in="SourceGraphic" in2="grain" mode="multiply"/>
+  <feDropShadow dx="5" dy="7" stdDeviation="3" flood-color="#153727" flood-opacity=".28"/>
+</filter>
+<filter id="lift" x="-30%" y="-30%" width="170%" height="170%"><feDropShadow dx="4" dy="5" stdDeviation="2.4" flood-color="#153727" flood-opacity=".26"/></filter>
+</defs><g filter="url(#paper)">
+<ellipse cx="111" cy="142" rx="76" ry="47" fill="#a98b6e"/>
+<ellipse cx="171" cy="100" rx="40" ry="41" fill="#b99a79"/>
+<ellipse cx="151" cy="44" rx="15" ry="52" fill="#bea07f" transform="rotate(-10 151 44)"/>
+<ellipse cx="187" cy="45" rx="15" ry="53" fill="#bea07f" transform="rotate(12 187 45)"/>
+<ellipse cx="151" cy="45" rx="6" ry="38" fill="#e4b6ad" transform="rotate(-10 151 45)"/>
+<ellipse cx="187" cy="46" rx="6" ry="39" fill="#e4b6ad" transform="rotate(12 187 46)"/>
+<circle cx="185" cy="94" r="5" fill="#1c2923"/>
+<circle cx="40" cy="132" r="22" fill="#f5efe4"/>
+<ellipse cx="101" cy="178" rx="41" ry="15" fill="#8e725b"/>
+<path d="M196 111 q20 6 28-2 M196 117 q21 10 29 5 M196 105 q11 7 20 0" fill="none" stroke="#765d49" stroke-width="4" stroke-linecap="round"/>
+<path d="M166 114 q12 11 26 3" fill="none" stroke="#8d6e55" stroke-width="4"/>
+</g></svg>

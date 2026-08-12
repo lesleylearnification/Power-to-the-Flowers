@@ -1,0 +1,186 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Power to the Flowers — V7 Polished Paper Art</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+<a class="skip-link" href="#game">Skip to game</a>
+<main id="game" class="app-shell">
+  <section id="intro" class="screen intro-screen active" aria-labelledby="title">
+    <div class="intro-grid">
+      <div class="gaia-wrap" aria-hidden="true">
+        <div class="paper-sun"></div>
+        <img class="gaia-art" src="assets/gaia-v7.png" alt="">
+        <div class="intro-flower f-a"></div><div class="intro-flower f-b"></div><div class="intro-flower f-c"></div>
+      </div>
+      <div class="intro-copy">
+        <p class="eyebrow">GAIA'S ULTIMATUM</p>
+        <h1 id="title">POWER TO THE FLOWERS</h1>
+        <p class="tagline">Build the Habitat. Save the Birds &amp; the Bees.</p>
+        <div class="speech-card">
+          <p><strong>Humans, I'm giving you one last chance.</strong></p>
+          <p class="big-number">20 YEARS.</p>
+          <p>Restore this right-of-way, keep the power flowing, and prove you can work with nature instead of repeatedly resetting it.</p>
+        </div>
+        <div class="species-row intro-species" aria-label="Species at stake">
+          <div class="species-card thriving"><img src="assets/bee-paper.png" alt=""><span>Bees</span></div>
+          <div class="species-card thriving"><img src="assets/monarch-paper.png" alt=""><span>Monarchs</span></div>
+          <div class="species-card thriving"><img src="assets/bird-paper.png" alt=""><span>Songbirds</span></div>
+          <div class="species-card thriving"><img src="assets/rabbit-paper.png" alt=""><span>Rabbits</span></div>
+          <div class="species-card thriving"><img src="assets/fox-paper.png" alt=""><span>Foxes</span></div>
+        </div>
+        <button id="startBtn" class="primary-btn">START YEAR 1 <span aria-hidden="true">→</span></button>
+      </div>
+    </div>
+  </section>
+
+  <section id="play" class="screen play-screen" aria-labelledby="playTitle">
+    <header class="topbar">
+      <div><p class="eyebrow">POWER TO THE FLOWERS</p><h2 id="playTitle">Build the Living Engine</h2></div>
+      <div class="reliability-badge" id="reliabilityBadge"><span aria-hidden="true">⚡</span> POWER: SAFE</div>
+    </header>
+
+    <section class="gaia-command" aria-labelledby="gaiaHeading">
+      <div class="gaia-avatar" aria-hidden="true"><img src="assets/gaia-v7.png" alt=""></div>
+      <div class="gaia-message">
+        <p class="eyebrow" id="gaiaHeading">GAIA RESPONDS</p>
+        <p id="gaiaText">Read the habitat before you act. Every choice changes what the next decade will ask of you.</p>
+        <div id="causalLink" class="causal-link" hidden></div>
+      </div>
+      <div class="living-engine-status">
+        <span class="status-label">LIVING ENGINE</span>
+        <strong id="engineStatus">FRAGILE</strong>
+        <span id="engineHint">Build compatible cover, diversity, and ecological function.</span>
+      </div>
+    </section>
+
+    <div class="play-layout">
+      <div class="main-column">
+        <section class="world-and-ui">
+          <div class="habitat-card" id="habitatCard">
+            <div class="sky-layer"><div class="cloud c1"></div><div class="cloud c2"></div></div>
+            <div class="tower tower-a"><span></span></div><div class="tower tower-b"><span></span></div><div class="wire w1"></div><div class="wire w2"></div>
+            <div class="ground-layer" id="groundLayer"></div>
+            <div class="flowerbed" id="flowerbed"></div>
+            <div class="invasives" id="invasiveLayer"></div>
+            <div class="world-animals" id="worldAnimals" aria-hidden="true"></div>
+            <div class="living-engine" id="livingEngine"><span>THE LIVING ENGINE</span></div>
+            <div class="world-caption" id="worldCaption">A fragile habitat is waiting for your first move.</div>
+          </div>
+
+          <aside class="side-ui">
+            <div class="metrics-grid" aria-label="Habitat metrics">
+              <div class="metric"><span>Compatibility</span><strong id="mCompatibility">34</strong><div class="meter"><i id="barCompatibility"></i></div></div>
+              <div class="metric"><span>Invasive Control</span><strong id="mInvasive">42</strong><div class="meter"><i id="barInvasive"></i></div></div>
+              <div class="metric"><span>Diversity</span><strong id="mDiversity">30</strong><div class="meter"><i id="barDiversity"></i></div></div>
+              <div class="metric"><span>Ecological Function</span><strong id="mFunction">28</strong><div class="meter"><i id="barFunction"></i></div></div>
+            </div>
+            <div class="species-row compact" id="speciesStatus" aria-label="Wildlife status"></div>
+            <div class="state-legend" aria-label="Wildlife status legend">
+              <span><i class="legend-dot color"></i> Full color = Thriving</span>
+              <span><i class="legend-dot gray"></i> Pale gray = Vulnerable</span>
+              <span><i class="legend-dot gone"></i> Gone = Left habitat</span>
+            </div>
+          </aside>
+        </section>
+
+        <section class="decision-panel" id="decisionPanel">
+          <p class="eyebrow" id="decisionYear">YEAR 1</p>
+          <h3 id="decisionTitle">Your first decision</h3>
+          <p id="decisionPrompt"></p>
+          <div class="choice-grid" id="choices"></div>
+          <p class="decision-note">Every choice changes the habitat you inherit later.</p>
+        </section>
+      </div>
+
+      <aside class="time-column">
+        <section class="clock-panel" aria-label="20-Year Habitat Clock">
+          <div class="clock-title">20-YEAR HABITAT CLOCK</div>
+          <div class="habitat-clock" id="clock">
+            <div class="clock-ring"></div>
+            <div class="clock-gears" aria-hidden="true"><i></i><i></i><i></i></div>
+            <div class="clock-hand" id="clockHand"></div>
+            <div class="clock-center"><span id="yearLabel">YEAR 1</span><small>OF 20</small></div>
+            <span class="tick t1">1 🐝</span><span class="tick t5">5 🦋</span><span class="tick t10">10 🐦</span><span class="tick t15">15 🐇</span><span class="tick t20">20 🦊</span>
+          </div>
+          <p class="clock-copy">The past stays on the clock. Later years reveal what earlier choices set in motion.</p>
+          <section class="row-health-panel" aria-labelledby="rowHealthTitle">
+            <div class="row-health-title" id="rowHealthTitle">RIGHT-OF-WAY HEALTH</div>
+            <div class="health-thermometer" role="img" aria-labelledby="healthStatusText">
+              <div class="health-track">
+                <span class="health-zone healing"></span>
+                <span class="health-zone holding"></span>
+                <span class="health-zone hurting"></span>
+                <i id="healthNeedle" class="health-needle"></i>
+              </div>
+            </div>
+            <div class="health-labels" aria-hidden="true">
+              <span>HEALING<small>Keep it up!</small></span>
+              <span>HOLDING<small>Needs more help</small></span>
+              <span>HURTING<small>At risk</small></span>
+            </div>
+            <p id="healthStatusText" class="health-status" aria-live="polite">HOLDING: The ROW is functioning, but the habitat still needs help.</p>
+          </section>
+          <div class="decision-trail" id="decisionTrail" aria-label="Past decisions"></div>
+        </section>
+      </aside>
+    </div>
+  </section>
+
+  <section id="reflection" class="screen result-screen" aria-labelledby="resultTitle">
+    <div class="result-wrap">
+      <p class="eyebrow">YEAR 20</p>
+      <h2 id="resultTitle"></h2>
+      <p id="resultSummary" class="result-summary"></p>
+      <div class="result-species species-row" id="resultSpecies"></div>
+      <div class="result-grid" id="resultMetrics"></div>
+      <div class="turning-point" id="turningPoint"></div>
+
+      <section class="journal-box" aria-labelledby="journalTitle">
+        <div class="journal-gaia" aria-hidden="true">G</div>
+        <div>
+          <p class="eyebrow">GAIA'S QUESTION FOR YOU</p>
+          <h3 id="journalTitle">What changed about the way you managed this habitat?</h3>
+          <p>Looking at your choices and their results, what did you learn about working with nature over these 20 years?</p>
+          <label for="reflectionJournal">Your reflection</label>
+          <textarea id="reflectionJournal" rows="5" maxlength="600" placeholder="Type your reflection here..."></textarea>
+          <p class="helper">Your reflection will be included in your shareable result graphic.</p>
+        </div>
+      </section>
+
+      <section class="transfer-box" aria-labelledby="transferTitle">
+        <h3 id="transferTitle">One last transfer question</h3>
+        <p>You're handed a new right-of-way tomorrow. What's the first thing you look for?</p>
+        <div class="reflection-choices" id="reflectionChoices">
+          <button data-answer="clear">What can be cleared immediately</button>
+          <button data-answer="compatible">Which compatible plant communities already exist</button>
+          <button data-answer="cheap">The cheapest treatment available</button>
+        </div>
+        <p id="reflectionFeedback" class="reflection-feedback" aria-live="polite"></p>
+      </section>
+
+      <section class="share-box" aria-labelledby="shareTitle">
+        <div>
+          <p class="eyebrow">MY LIVING ENGINE</p>
+          <h3 id="shareTitle">Save and share what you built</h3>
+          <p>Your graphic includes the habitat outcome, animal states, metrics, six decisions, Gaia's assessment, your reflection, and a learning takeaway.</p>
+        </div>
+        <canvas id="shareCanvas" width="1600" height="900" aria-label="Preview of your shareable Power to the Flowers results graphic"></canvas>
+        <div class="share-actions">
+          <button id="buildGraphicBtn" class="secondary-btn">UPDATE GRAPHIC</button>
+          <button id="downloadBtn" class="primary-btn">DOWNLOAD PNG</button>
+        </div>
+      </section>
+
+      <div class="end-actions">
+        <button id="restartBtn" class="secondary-btn">TRY ANOTHER 20 YEARS</button>
+      </div>
+    </div>
+  </section>
+</main>
+<script src="game.js"></script>
+</body>
+</html>
